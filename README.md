@@ -10,7 +10,7 @@ Edit event information, navigation, resources and FAQs in `index.html`.
 
 ## Branding
 
-The blue AWS Student Builder Group primary brandmark in `brand-blue.svg` is the original artwork from the program creative kit. The favicon uses the kit's program icon geometry with the same `#42B4FF` fill. The other illustrations come from the V2 archive. The site uses the V2 charcoal, light, mint and purple palette with `#42B4FF` in place of orange accents. AWS artwork is used for club identification.
+The site uses the supplied blue chip logo in `logo-blue.png` without altering the file. The other illustrations come from the V2 archive. The site uses the V2 charcoal, light, mint and purple palette with `#42B4FF` in place of orange accents. AWS artwork is used for club identification.
 
 ## Connect the existing Netlify project
 
