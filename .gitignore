@@ -1,0 +1,8 @@
+.DS_Store
+.netlify/
+.env
+.env.*
+*.woff
+*.woff2
+*.otf
+*.ttf
